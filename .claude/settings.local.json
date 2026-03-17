@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(kill:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(curl:*)",
+      "Bash(netstat:*)",
+      "Bash(vercel:*)",
+      "Bash(npm install:*)",
+      "Bash(git -C \"/c/Users/jackalchen/Claude Cowork/claude_code_treasure_game-initial\" diff -- src/App.tsx)",
+      "Bash(xxd \"/c/Users/jackalchen/Claude Cowork/claude_code_treasure_game-initial/src/App.tsx\")"
+    ]
+  }
+}
